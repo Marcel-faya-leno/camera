@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1765204276 source:c:\users\user\desktop\111\camera\main.c
+	<stdio.h>
+	<stdlib.h>
+	<unistd.h>
+
